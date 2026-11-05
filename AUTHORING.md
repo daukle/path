@@ -54,9 +54,9 @@ assumed: removing the file and re-checking out reproduces the failures.
 end-to-end suite. These cases were therefore authored here rather than recovered, and they are the
 first tests this behaviour has had of its own.
 
-Because this is a source plugin, its output is only observable through a language. The cases use a
-minimal `plaintext` fixture language that prints `<project> <module>` per resolved entry, which is
-deliberately not a copy of any of the four real language plugins.
+Because this is a source plugin, its output is only observable through a toolchain's
+dependencies. The cases use a minimal `plaintext` fixture toolchain that generates
+`<project> <module>` per resolved entry into `build/daukle/plaintext/deps.txt`.
 
 ## What CI builds this against
 
